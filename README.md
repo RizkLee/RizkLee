@@ -1,6 +1,6 @@
-- 👋 Hi, I’m @RizkLee, a undergraduate major in Geographic Information Science from Hunan Normal University.
+- 👋 Hi, I’m @RizkLee, a undergraduate major in Geographic Information Science.
 - 🌱 I’m currently learning Google Earh Engine Code / Flutter / Vue / Python / R.
-- 📫 Here is my email: rizklee@qq.com, welcome to contact with me!
+- 📫 Here is my email: ck@ckspace.me, welcome to contact with me!
 
 <!---
 RizkLee/RizkLee is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
