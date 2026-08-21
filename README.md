@@ -1,8 +1,3 @@
 - 👋 Hi, I’m @RizkLee, a undergraduate major in Geographic Information Science.
-- 🌱 I’m currently learning Google Earh Engine Code / Flutter / Vue / Python / R.
+- 🌱 I’m currently learning Google Earh Engine / Kotlin / Vue / Python / R.
 - 📫 Here is my email: ck@ckspace.me, welcome to contact with me!
-
-<!---
-RizkLee/RizkLee is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
