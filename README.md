@@ -1,3 +1,3 @@
-- 👋 Hi, I’m @RizkLee, a undergraduate major in Geographic Information Science.
-- 🌱 I’m currently learning Google Earh Engine / Kotlin / Vue / Python / R.
+- 👋 Hi, I’m @RizkLee
+- 🌱 I’m currently learning Kotlin / Python / Dart.
 - 📫 Here is my email: ck@ckspace.me, welcome to contact with me!
